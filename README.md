@@ -63,6 +63,7 @@ Currently building <b>LocalLoop</b> — a hyperlocal community platform for Indi
 
 - LinkedIn: [himanshu331842](https://www.linkedin.com/in/himanshu331842/)
 - Email: himanshuchahar3318@gmail.com
+- Phone : 8171684541
 
 <!--
 💡 Note for Himanshu: GitHub doesn't support <p align="center"> reliably everywhere,
